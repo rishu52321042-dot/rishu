@@ -1,4 +1,4 @@
 # Shadow Garden
-author - Rishu
+Rishu
 <br>
-Hello 
+Hello World
