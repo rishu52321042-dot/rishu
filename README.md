@@ -2,4 +2,7 @@
 Rishu
 <br>
 Hello World
-this change is happening vs code
+<br>
+this change is occuring inside vs code
+<br>
+learning git and github
